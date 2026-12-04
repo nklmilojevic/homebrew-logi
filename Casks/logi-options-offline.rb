@@ -1,6 +1,6 @@
 cask "logi-options-offline" do
-  version "2.9.1013853"
-  sha256 "b1b1ddb0805891f0f0ed88b24cde0718cdac0d62b3ee7b520105e8ad53b19573"
+  version "3.0.1033036"
+  sha256 "d2dd396c05aaa7d100ceb7ca5a1c77fab4a869572a8b4b05c4bdc03f048be563"
 
   url "https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer_offline.zip"
   name "Logi Options Offline"
